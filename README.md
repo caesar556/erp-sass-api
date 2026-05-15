@@ -6,7 +6,7 @@ A scalable, production-ready ERP backend built with NestJS, following a modular 
 
 🧠 Overview
 
-This project is designed as a modern ERP backend that supports:
+This project is make it by as a modern ERP backend that supports:
 
 - Multi-tenant architecture (Organization-based)
 - Double-entry accounting system
